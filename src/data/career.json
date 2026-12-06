@@ -1,6 +1,17 @@
 {
   "career": [
     {
+      "name": "Tinker Air Force Base 76 SWEG",
+      "href": "https://www.ou.edu/coe",
+      "title": "Computer Scientist",
+      "logo": "/tinker.jpg",
+      "start": "Oct 2026",
+      "end": "Present",
+      "description": [
+       
+      ]
+    },
+    {
       "name": "University of Oklahoma",
       "href": "https://www.ou.edu/coe",
       "title": "Undergraduate Research Assistant",
